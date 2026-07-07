@@ -1,0 +1,208 @@
+=========================================================================
+MULTI-CAPABILITY AI ASSISTANT - EXAMPLE INTERACTIONS
+=========================================================================
+
+-------------------------------------------------------------------------
+EXAMPLE 1: Calculator Tool
+-------------------------------------------------------------------------
+You> what is 15% of 200?
+Assistant> 15% of 200 is 30.
+
+You> calculate (25 + 15) * 4 / 8
+Assistant> (25 + 15) * 4 / 8 = 20.0
+
+-------------------------------------------------------------------------
+EXAMPLE 2: Email Writer (with research)
+-------------------------------------------------------------------------
+You> write a formal email about a project deadline extension
+Assistant> Subject: Request for Project Deadline Extension
+
+Dear [Recipient Name],
+
+I hope this message finds you well. I am writing to formally request an
+extension for the [Project Name] deliverable originally due on [Date].
+Due to unforeseen circumstances, I would like to propose a revised
+deadline of [New Date]. I assure you that the additional time will be
+used to deliver a higher quality result.
+
+Please let me know if this extension is acceptable or if we can schedule
+a brief call to discuss further.
+
+Best regards,
+[Your Name]
+
+-------------------------------------------------------------------------
+EXAMPLE 3: Email with Tone
+-------------------------------------------------------------------------
+You> draft a friendly email inviting the team to a pizza lunch on Friday
+Assistant> Subject: Pizza Friday! 🍕
+
+Hey Team!
+
+Guess what? This Friday we're having a pizza lunch to celebrate our
+hard work on the recent release. I'll be ordering from [favorite place]
+around noon. Vegetarian and halal options will be available.
+
+Swing by the break room and bring your appetite!
+
+Cheers,
+[Your Name]
+
+-------------------------------------------------------------------------
+EXAMPLE 4: Smart Summarizer with Analytics
+-------------------------------------------------------------------------
+You> summarize: Artificial intelligence is rapidly transforming industries
+across the globe. From healthcare to finance, organizations are leveraging
+AI to automate tasks, gain insights, and improve decision making. Machine
+learning models can now diagnose diseases, predict market trends, and
+even generate human-like text. However, concerns about job displacement,
+bias, and privacy continue to grow. Striking a balance between innovation
+and responsible deployment remains a critical challenge.
+
+Assistant> ============================================================
+SUMMARY
+============================================================
+AI is transforming industries by automating tasks and improving decisions
+across healthcare and finance, while raising concerns about jobs, bias,
+and privacy that require responsible deployment.
+
+------------------------------------------------------------
+ANALYTICS
+------------------------------------------------------------
+Original word count : 65
+Summary word count  : 26
+Words reduced       : 39
+Reduction           : 60.0%
+Summary length      : short
+============================================================
+
+-------------------------------------------------------------------------
+EXAMPLE 5: Data Analyzer Tool
+-------------------------------------------------------------------------
+You> analyze these numbers: 25, 30, 35, 40, 45, 50, 55
+Assistant> Here is the analysis of your data:
+  Count    : 7
+  Sum      : 280
+  Average  : 40.0
+  Max      : 55
+  Min      : 25
+
+-------------------------------------------------------------------------
+EXAMPLE 6: Weather Tool
+-------------------------------------------------------------------------
+You> what is the weather in Multan?
+Assistant> The current weather in Multan is: Hot, 38C, Sunny.
+
+You> how is the weather in Karachi?
+Assistant> The current weather in Karachi is: Humid, 30C, Overcast.
+
+-------------------------------------------------------------------------
+EXAMPLE 7: Time Tool
+-------------------------------------------------------------------------
+You> what time is it in Tokyo?
+Assistant> The current time in Asia/Tokyo is 2025-07-07 14:30:15 (Monday).
+
+You> what time is it in New York?
+Assistant> The current time in America/New_York is 2025-07-07 01:30:15 (Monday).
+
+-------------------------------------------------------------------------
+EXAMPLE 8: Chat with Memory
+-------------------------------------------------------------------------
+You> my name is Ahmed and I live in Multan
+Assistant> Nice to meet you, Ahmed! Multan is a great city. How can I
+help you today?
+
+You> what is my name and where do I live?
+Assistant> Your name is Ahmed, and you live in Multan.
+
+You> what is the weather where I live?
+Assistant> [uses get_weather tool] The current weather in Multan is:
+Hot, 38C, Sunny.
+
+-------------------------------------------------------------------------
+EXAMPLE 9: Tool Chaining
+-------------------------------------------------------------------------
+You> I have sales data: 120, 150, 180, 90, 200. What is the average
+and what percentage is it of 1000?
+Assistant> [uses analyze_data, then calculate]
+Your sales data analysis:
+  Sum     : 740
+  Average : 148.0
+  Max     : 200
+  Min     : 90
+
+The average (148) is 14.8% of 1000.
+
+-------------------------------------------------------------------------
+EXAMPLE 10: Multi-line Summarizer (/summarize command)
+-------------------------------------------------------------------------
+You> /summarize
+--- Multi-line mode. Paste your text. Type END on its own line to finish. ---
+Artificial intelligence is rapidly transforming industries across the globe.
+From healthcare to finance, organizations are leveraging AI to automate
+tasks, gain insights, and improve decision making. Machine learning models
+can now diagnose diseases, predict market trends, and even generate
+human-like text. However, concerns about job displacement, bias, and
+privacy continue to grow. Striking a balance between innovation and
+responsible deployment remains a critical challenge.
+END
+Length (short/medium/long)? Enter for default:
+> medium
+
+Assistant> ============================================================
+SUMMARY
+============================================================
+AI is transforming industries worldwide by automating tasks and improving
+decisions across healthcare and finance. While it enables powerful new
+capabilities, growing concerns around jobs, bias, and privacy require
+responsible deployment.
+
+------------------------------------------------------------
+ANALYTICS
+------------------------------------------------------------
+Original word count : 65
+Summary word count  : 38
+Words reduced       : 27
+Reduction           : 41.5%
+Summary length      : medium
+============================================================
+
+-------------------------------------------------------------------------
+EXAMPLE 11: Guided Email Writer (/email command)
+-------------------------------------------------------------------------
+You> /email
+--- Guided Email Writer ---
+What is the email about? quarterly review meeting invitation
+Tone options: formal / friendly / casual  (default: formal)
+Tone> friendly
+Research the topic first? (y/N)
+> y
+
+Working...
+
+Assistant> Subject: You're Invited - Quarterly Review Meeting
+
+Hey Team!
+
+Hope you're doing great. It's that time again - our quarterly review
+meeting is coming up and I'd love for you to be there. We'll be going
+over the highlights from the last quarter, what we learned, and where
+we're headed next.
+
+Date: [TBD]
+Time: [TBD]
+Location: [TBD]
+
+Please come ready to share one win and one challenge from your area.
+Looking forward to catching up!
+
+Cheers,
+[Your Name]
+
+-------------------------------------------------------------------------
+EXAMPLE 12: Exit
+-------------------------------------------------------------------------
+You> /exit
+Goodbye!
+
+=========================================================================
